@@ -2,12 +2,41 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kollegi OS — Privacy Policy</title>
+  <link rel="icon" type="image/png" href="./logo.png">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      background: radial-gradient(circle at top, #101b38 0%, #070b14 60%, #04060c 100%);
+      color: #e6ecf8; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    .card {
+      max-width: 640px; width: 100%; padding: 36px 32px; border-radius: 20px;
+      background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(96, 165, 250, 0.22);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); backdrop-filter: blur(12px);
+    }
+    .head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .logo { width: 48px; height: 48px; border-radius: 50%; }
+    h1 { margin: 0; font-size: 24px; }
+    p { margin: 0 0 14px; color: #b7c5dd; line-height: 1.65; }
+    a { color: #7dd3fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy — Kollegi OS</h1>
-  <p>Kollegi OS is a personal automation tool used solely by its owner (Viktor Mitrofanov).</p>
-  <p>Google Tasks data is accessed strictly on behalf of the owner to read and manage the owner's own task list. No personal data is sold, shared, or transferred to third parties.</p>
-  <p>Contact: viktor79104939955@gmail.com</p>
+  <main class="card">
+    <div class="head">
+      <img class="logo" src="./logo.png" alt="Kollegi OS logo">
+      <h1>Privacy Policy — Kollegi OS</h1>
+    </div>
+    <p>Kollegi OS is a personal automation workspace used solely by its owner, Viktor Mitrofanov.</p>
+    <p>Google Tasks data is accessed strictly on behalf of the owner to read and manage the owner's own <strong>KOLLEGI_OS</strong> task list. Read-only access is separated from owner-confirmed write operations.</p>
+    <p>No personal data is sold, shared, or transferred to third parties. OAuth tokens are stored locally using Windows DPAPI encryption.</p>
+    <p>Contact: <a href="mailto:viktor79104939955@gmail.com">viktor79104939955@gmail.com</a></p>
+    <p><a href="./">← Back to Kollegi OS</a></p>
+  </main>
 </body>
 </html>
